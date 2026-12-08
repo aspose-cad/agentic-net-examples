@@ -261,4 +261,5 @@
 - Aspose.HTML: https://github.com/aspose-html/agentic-net-examples
 - Aspose.Imaging: https://github.com/aspose-imaging/agentic-net-examples
 - Aspose.Slides: https://github.com/aspose-slides/agentic-net-examples
+- Aspose.Email: https://github.com/aspose-email/agentic-net-examples
 - Aspose.BarCode: https://github.com/aspose-barcode/agentic-net-examples
